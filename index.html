@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Scheda di Esposizione Giornaliera</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 20px; background-color: #f8f8f8; }
+  h2 { text-align: center; }
+  table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+  th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+  th { background-color: #eee; }
+  input, select, textarea { width: 100%; padding: 5px; box-sizing: border-box; }
+  textarea { resize: vertical; }
+  .section { margin-bottom: 20px; }
+</style>
+</head>
+<body>
+
+<h2>Scheda di Esposizione Giornaliera</h2>
+
+<div class="section">
+  <h3>Dati Generali</h3>
+  <label>Nome e Cognome: <input type="text" name="nome"></label><br><br>
+  <label>Data: <input type="date" name="data"></label><br><br>
+  <label>Cantiere / Postazione: <input type="text" name="postazione"></label>
+</div>
+
+<div class="section">
+  <h3>Esposizione a Rumore</h3>
+  <label>Livello stimato/misurato (dB(A)): <input type="number" name="rumore" step="0.1"></label><br><br>
+  <label>Durata esposizione (ore/minuti): <input type="text" name="durataRumore"></label><br><br>
+  <label>DPI utilizzati: <input type="text" name="dpiRumore"></label>
+</div>
+
+<div class="section">
+  <h3>Esposizione a Vibrazioni</h3>
+  <label>Tipo vibrazione:
+    <select name="tipoVibrazione">
+      <option value="mano-braccio">Mano-Braccio</option>
+      <option value="corpo-intero">Corpo Intero</option>
+    </select>
+  </label><br><br>
+  <label>Durata esposizione: <input type="text" name="durataVibrazione"></label><br><br>
+  <label>Macchinario / Attrezzatura: <input type="text" name="macchinario"></label><br><br>
+  <label>DPI utilizzati: <input type="text" name="dpiVibrazione"></label>
+</div>
+
+<div class="section">
+  <h3>Esposizione al Microclima</h3>
+  <label>Temperatura percepita / WBGT: <input type="text" name="temperatura"></label><br><br>
+  <label>Condizioni ambientali: <input type="text" name="condizioni"></label><br><br>
+  <label>Pausa / area di sosta: <input type="text" name="pausa"></label><br><br>
+  <label>Sintomi avvertiti:
+    <textarea name="sintomi" rows="4" placeholder="Vertigini, confusione termica, tremore, ecc."></textarea>
+  </label>
+</div>
+
+<div class="section">
+  <h3>Segnalazioni e Note</h3>
+  <textarea name="note" rows="4" placeholder="Eventuali anomalie o azioni correttive"></textarea>
+</div>
+
+<div class="section">
+  <label>Firma del lavoratore: <input type="text" name="firma"></label>
+</div>
+
+<button type="submit">Invia scheda</button>
+
+</body>
+</html>
